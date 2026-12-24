@@ -51,7 +51,10 @@ In summary, build at your own risk. I am not liable for any damage or injury cau
 Below is the breakdown of all materials you will need to build a Egg Boy Color.
 
 ## Build Components
-- **PCB:** The Egg Boy Color uses a fully custom PCB designed to fit within the custom shell while still using many of the original GBC components. The following board parameters are **required** or highly recommended, all other paremeters(color, etc) are up to you:
+- **CGB uCart:** The EBC uses the CGB uCart standard for cartridges. While the cartridges aren't technically part of the EBC build, it's useless without at least one.
+  - [CGB uCart repo](https://github.com/leggomyfroggo/CGBuCart)
+  - NOTE: There are MBC3 and MBC5 designs for CGB uCarts, which covers most games. Production files for those are coming soon -- **license for initial designs will be fully non-commercial, no exceptions.**
+- **PCB:** The EBC uses a fully custom PCB designed to fit within the custom shell while still using many of the original GBC components. The following board parameters are **required** or highly recommended, all other paremeters(color, etc) are up to you:
   - **Layers:** 4-layer
   - **Thickness:** 0.8mm
   - **Surface finish:** HASL, ENIG, etc.
