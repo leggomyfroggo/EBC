@@ -1,5 +1,13 @@
 # EBC
+
+<img src="images/readme_header.jpg" height="600">
+
 The Egg Boy Color is a Game Boy Color small enough to fit on a keychain.
+
+# Current Status: BETA
+Build at your own risk. I am the only person who has built one so far, and while the production files are near complete, there is a chance that it will not work for you.
+
+Status will move to RC(release candidate) if and when multiple other people build one successfully.
 
 # Attribution
 Before getting to the build, it's important to provide attribution to the other project(s) that have in part gone into the Egg Boy Color.
@@ -50,21 +58,24 @@ Below is the breakdown of all materials you will need to build a Egg Boy Color.
 - **Shell:** The shell for the Egg Boy Color is a fully custom design, designed specifically for CNC machining -- resin 3D printing should work, but is untested. Tested and verified materials are below, but all orders are at your own risk:
   - Verified CNC materials: Aluminum
 - **Screws:** The shell is designed to be put together using 2 x M1.6 6mm and 2 x M1.2 4mm screws.
-- **Buttons:** The Egg Boy Color uses custom buttons that have been designed for CNC machining, though resin printing should also work, but is untested.
+  - 2 x M1.6 by 6mm machine screws
+  - 2 x M1.2 by 4mm machine screws
+- **Buttons:** The Egg Boy Color uses custom buttons that have been designed for CNC machining. Resin printing should also work, but is untested. The current buttons require membranes, but a membrane-less design is in the works.
   - Verified CNC materials: Aluminum, PC, Delrin/Acetal
-- **Membranes:** Membranes are custom designed, and are intended to be cast/molded from 60A silicone.
+- **Membranes:** Membranes are custom designed, and are intended to be cast/molded from 60A silicone. A possible alternative is FDM printing from TPU, but this is untested
+  - [**Order from FroggoCustoms**](https://froggocustoms.com/) - coming soon
 - **Screen:** Youritech ET015SQ05 1.54" 320x320 LCD display
   - [Order from Youritech](https://youritech-online.com/products/1-54-inch-320x320-square-lcd-24pin-spi-4-interface-full-view-angle-tft-lcd-display?_pos=2&_sid=3bbec8eb2&_ss=r)
 - **Screen Lens:** The Egg Boy Color makes use of a custom designed glass screen lens. Suggested suppliers:
-  - [**Order from FroggoCustoms**](https://froggocustoms.com/) - lens coming soon
+  - [**Order from FroggoCustoms**](https://froggocustoms.com/) - coming soon
   - Alibaba, requires obtaining quote with technical drawings
-- **Battery:** The Egg Boy Color is designed to make use of a 402030 lipo battery.
+- **Battery:** The Egg Boy Color is designed to make use of a 402030 lipo battery with a Molex Pico-EZmate 2-pin 1.2mm pitch connector.
 
   NOTE: LiPo batteries can be dangerous if mishandled. NEVER use unprotected cells.
 
 ## Shell Ordering Notes
 ### CNC Machining
-- For both front and back shells, be sure to include the technical drawings, request tapped holes, and select 0.1mm as the tightest tolerance.
+- For both front and back shells, be sure to include the technical drawings(WIP), request tapped holes, and select 0.1mm as the tightest tolerance.
 
 ## PCB Components
 - **Harvested GBC Parts:** You will need a donor GBC of revision CPU-05 or earlier -- CPU-06 revisions will NOT work -- that retains the following components in working order:
